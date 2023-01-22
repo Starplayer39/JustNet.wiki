@@ -1,5 +1,5 @@
 ```cs
-static void RunAsClient()
+void RunAsClient()
 {
     NetworkRunner runner = new NetworkRunner(Constant.NetworkRunningType.Client);
     runner.ClientRunner.OnStart += () => Console.WriteLine($"Starting client ... {runner.ClientRunner.IPAddress} / {runner.ClientRunner.Port}");
